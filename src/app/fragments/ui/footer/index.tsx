@@ -75,14 +75,14 @@ const FooterFragment = () => {
             {/* Contact Info */}
             <div className="space-y-3">
               <a
-                href="tel:+1234567890"
+                href="tel:+233207153443"
                 className="flex items-center gap-2 text-sm text-zinc-400 hover:text-red-500 transition-colors duration-200 group"
               >
                 <RiPhoneFill
                   size={16}
                   className="text-red-600 group-hover:scale-110 transition-transform duration-200"
                 />
-                <span>+1 (234) 567-890</span>
+                <span>+233 20715443</span>
               </a>
               <a
                 href="mailto:info@powerjet.com"
@@ -99,7 +99,7 @@ const FooterFragment = () => {
                   size={16}
                   className="text-red-600 mt-0.5 flex-shrink-0"
                 />
-                <span>123 Auto Parts Ave, Motor City, MC 12345</span>
+                <span>Rounabout, Nii Ankrah Road Lashibi, P9 Omanyeaba Ave, Tema</span>
               </div>
             </div>
           </div>

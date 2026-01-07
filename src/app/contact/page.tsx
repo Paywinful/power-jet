@@ -26,7 +26,7 @@ const contactInfo = [
   {
     icon: RiPhoneLine,
     title: "Call Us",
-    details: ["+233 801 234 5678", "+233 809 876 5432"],
+    details: ["+233 20715443"],
     link: `tel:${phone}`,
   },
   {
@@ -208,7 +208,7 @@ export default function ContactPage() {
                       value={formData.name}
                       onChange={handleChange}
                       className="w-full px-4 py-3 border text-sm border-zinc-300 dark:border-zinc-700 rounded-lg bg-white dark:bg-zinc-800 text-zinc-900 dark:text-white focus:outline-none focus:ring-[1px] focus:ring-gray-400 dark:focus:ring-emerald-400"
-                      placeholder="John Doe"
+                      placeholder="Daniel Rockson"
                     />
                   </div>
 
@@ -227,7 +227,7 @@ export default function ContactPage() {
                       value={formData.email}
                       onChange={handleChange}
                       className="w-full px-4 py-3 border text-sm border-zinc-300 dark:border-zinc-700 rounded-lg bg-white dark:bg-zinc-800 text-zinc-900 dark:text-white focus:outline-none focus:ring-[1px] focus:ring-gray-400 dark:focus:ring-emerald-400"
-                      placeholder="john@example.com"
+                      placeholder="daniel@example.com"
                     />
                   </div>
                 </div>
